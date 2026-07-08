@@ -1,0 +1,172 @@
+/* ===========================
+   STYLE GÉNÉRAL
+=========================== */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f9f4;
+    color: #333;
+    margin: 20px;
+}
+
+/* ===========================
+   TITRE
+=========================== */
+
+h1 {
+    text-align: center;
+    color: #2e8b57;
+}
+
+/* ===========================
+   MENU DE NAVIGATION
+=========================== */
+
+nav {
+    text-align: center;
+    margin: 20px 0;
+}
+
+nav a {
+    display: inline-block;
+    background-color: #2e8b57;
+    color: white;
+    text-decoration: none;
+    padding: 12px 22px;
+    margin: 5px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #1f6b45;
+    transform: scale(1.05);
+}
+
+/* ===========================
+   LIGNES
+=========================== */
+
+hr {
+    border: 1px solid #2e8b57;
+    margin: 20px 0;
+}
+
+/* ===========================
+   PARAGRAPHES
+=========================== */
+
+p {
+    text-align: justify;
+    line-height: 1.7;
+    font-size: 16px;
+}
+
+/* ===========================
+   LISTE
+=========================== */
+
+ul {
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px 40px;
+    width: fit-content;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+li {
+    margin: 8px 0;
+}
+
+/* ===========================
+   IMAGES
+=========================== */
+
+img {
+    border-radius: 10px;
+    margin: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+/* ===========================
+   VIDÉO
+=========================== */
+
+iframe {
+    margin: 10px;
+    border-radius: 10px;
+}
+
+/* ===========================
+   FORMULAIRE
+=========================== */
+
+form {
+    background-color: white;
+    width: 700px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+fieldset {
+    border: 2px solid #2e8b57;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+legend {
+    color: #2e8b57;
+    font-weight: bold;
+}
+
+label {
+    font-weight: bold;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    width: auto;
+}
+
+input[type="submit"],
+input[type="reset"] {
+    width: auto;
+    background-color: #2e8b57;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin-right: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+    background-color: #1f6b45;
+}
+
+/* ===========================
+   PIED DE PAGE (optionnel)
+=========================== */
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+    color: #666;
+}

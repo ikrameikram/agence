@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Travel Morocco</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </head>
+  <body>
+    <h1>Contactez Travel Morocco</h1>
+    <hr />
+
+    <nav>
+      <a href="index.html">Accueil</a> |
+      <a href="Destinations.html">Destinations</a> |
+      <a href="reservation.html">Réservations</a> |
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <hr />
+
+    <h2>Nos coordonnées</h2>
+    <p>
+      <strong>Adresse :</strong> 123 Boulevard Mohammed V, Casablanca, Maroc
+    </p>
+    <p><strong>Téléphone :</strong> +212 5 22 00 00 00</p>
+    <p><strong>Email :</strong> contact@monsite.com</p>
+
+    <h2>Horaires d'ouverture</h2>
+
+    <table border="1" cellpadding="8">
+      <tr>
+        <th>Jour</th>
+        <th>Horaires</th>
+      </tr>
+      <tr>
+        <td>Lundi - Vendredi</td>
+        <td>09:00 - 18:00</td>
+      </tr>
+      <tr>
+        <td>Samedi</td>
+        <td>09:00 - 13:00</td>
+      </tr>
+      <tr>
+        <td>Dimanche</td>
+        <td>Fermé</td>
+      </tr>
+    </table>
+
+    <h2>Notre localisation</h2>
+
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3323.899430673855!2d-7.589843!3d33.573110!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xda7d29b1f7f3c5d%3A0x3c5d!2sCasablanca!5e0!3m2!1sfr!2sma!4v1710000000000"
+      width="300"
+      height="250"
+      style="border: 0"
+      allowfullscreen=""
+      loading="lazy"
+    >
+    </iframe>
+
+    <h2>Formulaire de contact</h2>
+
+    <form action="#" method="post">
+      <label for="nom">Nom :</label><br />
+      <input type="text" id="nom" name="nom" required /><br /><br />
+
+      <label for="email">Email :</label><br />
+      <input type="email" id="email" name="email" required /><br /><br />
+
+      <label for="sujet">Sujet :</label><br />
+      <input type="text" id="sujet" name="sujet" required /><br /><br />
+
+      <label for="message">Message :</label><br />
+      <textarea
+        id="message"
+        name="message"
+        rows="5"
+        cols="50"
+        required
+      ></textarea
+      ><br /><br />
+
+      <input type="submit" value="Envoyer" />
+      <input type="reset" value="Réinitialiser" />
+    </form>
+  </body>
+</html>
